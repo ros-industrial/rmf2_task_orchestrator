@@ -2,7 +2,7 @@
 Changelog for package rmf2_task_orchestrator
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
+0.1.0 (2026-11-30)
 -----------
 
 * fix(to): add slight delay to bevy update loop (`#26 <https://github.com/ros-industrial/rmf2_task_orchestrator/issues/26>`_)
